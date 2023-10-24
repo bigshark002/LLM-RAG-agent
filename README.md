@@ -21,8 +21,8 @@ Before you begin, ensure you have met the following requirements:
 2. Clone the repository:
 
    ```bash
-   git clone https://github.com/sridhama/llm-rag-agent
-   cd llm-rag-agent
+   git clone git@github.com:bigshark002/LLM-RAG-agent.git
+   cd LLM-RAG-agent
    ```
 
 3. Install the required packages:
